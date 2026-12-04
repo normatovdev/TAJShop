@@ -123,7 +123,7 @@ export const products = [
     price: 8990,
     oldPrice: 9900,
     badge: '-9%',
-    image: new URL('../assets/xiaomi-15-cutout.png', import.meta.url).href,
+    image: new URL('../assets/Xiaomi-15-cutout.png', import.meta.url).href,
   },
   {
     id: 11,
@@ -136,7 +136,7 @@ export const products = [
     price: 4990,
     oldPrice: 5500,
     badge: '-9%',
-    image: new URL('../assets/xiaomi-14t-cutout.png', import.meta.url).href,
+    image: new URL('../assets/Xiaomi-14t-cutout.png', import.meta.url).href,
   },
   {
     id: 12,
@@ -149,7 +149,7 @@ export const products = [
     price: 2600,
     oldPrice: 2900,
     badge: '-10%',
-    image: new URL('../assets/redmi-note-13-pro-cutout.png', import.meta.url).href,
+    image: new URL('../assets/REDMI-note-13-pro-cutout.png', import.meta.url).href,
   },
   {
     id: 13,
@@ -162,7 +162,7 @@ export const products = [
     price: 1799,
     oldPrice: 2100,
     badge: '-14%',
-    image: new URL('../assets/redmi-15-cutout.png', import.meta.url).href,
+    image: new URL('../assets/REDMI-15-cutout.png', import.meta.url).href,
   },
   {
     id: 14,
